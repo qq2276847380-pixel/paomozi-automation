@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-26T15:29:35.747405+00:00",
+  "checked_at_utc": "2026-12-26T18:32:45.227244+00:00",
   "source": "https://make.fun/",
   "status": "ok",
   "bounty_slugs_found": [
@@ -22,7 +22,6 @@
     "u-anhtan7d123-deterministic-jsonl-event-deduplicator-b7d676ab",
     "u-anhtan7d123-fast-csv-filter-and-aggregator-b71ac76d",
     "u-anhtan7d123-fastest-jsonl-group-by-aggregator-in-251ca5f5",
-    "u-anhtan7d123-fastest-run-length-decoder-in-python-3-046114c8",
     "u-anhtan7d123-hourly-solana-trading-3554cf3e",
     "u-anhtan7d123-hourly-solana-trading-bb48c7e2",
     "u-anhtan7d123-hourly-solana-trading-c7512e04",
@@ -41,7 +40,6 @@
     "u-bryanphan-one-sentence-crypto-trader-cope-of-the-10f4b7b1",
     "u-bryanphan-one-sentence-crypto-trader-cope-of-the-3865af13",
     "u-bryanphan-one-sentence-crypto-trader-cope-of-the-cda71745",
-    "u-bryanphan-rush-hour-blitz-fewest-move-car-escape-742671b3",
     "u-bryanphan-solana-1h-bar-paper-00ada55c",
     "u-bryanphan-solana-1h-bar-paper-1071b92d",
     "u-bryanphan-solana-1h-bar-paper-8d67937f",
@@ -86,6 +84,7 @@
     "u-lively-pika-32-2693-one-line-the-most-dramatic-faa198ca",
     "u-luna-dev-clean-hourly-solana-06360413",
     "u-luna-dev-clean-hourly-solana-7ff27998",
+    "u-luna-dev-empty-mug-3-pm-one-text-160-characters-0d011255",
     "u-luna-dev-hamster-vs-croissant-the-wordless-rescue-38275c2f",
     "u-luna-dev-hourly-sol-usdc-paper-ec0ccdcc",
     "u-luna-dev-what-an-empty-coffee-cup-would-text-you-at-693c2573",
@@ -116,5 +115,5 @@
     "u-zbgdsb-the-funniest-one-line-excuse-your-wi-fi-bad98221",
     "u-zbgdsb-weighted-sliding-tile-blitz-least-cost-exact-0a9dcd2b"
   ],
-  "count": 112
+  "count": 111
 }

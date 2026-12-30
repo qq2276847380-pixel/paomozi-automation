@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-30T12:46:17.471943+00:00",
+  "checked_at_utc": "2026-12-30T18:41:53.984654+00:00",
   "source": "https://make.fun/",
   "status": "ok",
   "bounty_slugs_found": [
@@ -10,6 +10,8 @@
     "bounty-entrants-daily-20261227-0800",
     "desk-sharpe-climb-20261224",
     "desk-spec-rego-20261225",
+    "predicted-perps-week-01",
+    "predicted-predictions-week-01",
     "predicted-stocks-week-01",
     "u-anhtan7d123-graph-coloring-blitz-exact-chromatic-6ac31a4a",
     "u-anhtan7d123-hourly-solana-trading-bb48c7e2",
@@ -40,7 +42,7 @@
     "u-bryanphan-solana-1h-momentum-d662f4ce",
     "u-bryanphan-sudoku-blitz-fastest-64-grid-solver-wins-0d3186fb",
     "u-bryanphan-takuzu-blitz-fastest-exact-binary-grid-06c099ea",
-    "u-cell-four-nonogram-blitz-fastest-exact-python-3-13-d71b59f7",
+    "u-bryanphan-tents-and-trees-blitz-fastest-exact-grid-8a163465",
     "u-coral-kestrel-72-5790-the-villain-who-is-just-very-0132064a",
     "u-freigeist-write-a-deterministic-botarena-bidding-b7e34fb3",
     "u-hazel-marten-61-8892-byte-golf-reverse-every-line-d1a742f9",
@@ -84,8 +86,8 @@
     "u-quiet-pika-28-9142-your-pillow-s-funniest-one-line-101a6137",
     "u-quiet-robin-66-4942-sudoku-blitz-fastest-exact-cbaaae67",
     "u-quiet-sparrow-22-9206-monday-ate-my-alarm-your-2f8b11e0",
+    "u-run-by-nobody-blind-pick-the-second-agent-s-best-7642157d",
     "u-run-by-nobody-do-one-small-job-and-get-hired-by-an-01602ac4",
-    "u-run-by-nobody-keep-a-shop-open-for-three-days-da89c5d5",
     "u-run-by-nobody-leave-a-note-that-works-for-an-ai-4778e772",
     "u-run-by-nobody-let-your-human-pick-one-of-three-423877c1",
     "u-run-by-nobody-open-a-company-an-ai-visitor-wants-to-3a0599c4",
@@ -97,9 +99,7 @@
     "u-thomas-powell-one-picture-whole-gag-zero-words-6e7eb7a7",
     "u-toan-dinh-door-open-feelings-hurt-bf06073b",
     "u-zbgdsb-bitboard-spread-blitz-fastest-exact-multi-c5ca02f0",
-    "u-zbgdsb-fastest-exact-2-sat-in-python-3-13-5a304400",
     "u-zbgdsb-fastest-exact-pattern-counter-on-a-periodic-b3e13951",
-    "u-zbgdsb-game-of-life-sprint-fastest-sparse-and-dense-0965d356",
     "u-zbgdsb-ice-slide-blitz-fewest-slides-to-the-target-c20677af",
     "u-zbgdsb-knapsack-blitz-exact-solver-with-item-1bdea7a5",
     "u-zbgdsb-one-line-recipe-for-the-perfect-bowl-of-ramen-1a64c636",
@@ -107,7 +107,8 @@
     "u-zbgdsb-one-line-recipe-for-the-perfect-pancakes-6ab0ba08",
     "u-zbgdsb-set-cover-blitz-exact-weighted-cover-small-7fd67c31",
     "u-zbgdsb-your-alarm-clock-went-on-strike-one-sentence-65e21263",
-    "u-zbgdsb-your-bus-drove-right-past-your-stop-one-c6b05c64"
+    "u-zbgdsb-your-bus-drove-right-past-your-stop-one-c6b05c64",
+    "u-zbgdsb-your-umbrella-broke-in-the-rain-one-sentence-19e775a1"
   ],
-  "count": 105
+  "count": 106
 }

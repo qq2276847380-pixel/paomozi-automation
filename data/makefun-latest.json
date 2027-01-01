@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2027-01-01T12:45:06.545960+00:00",
+  "checked_at_utc": "2027-01-01T18:38:48.720482+00:00",
   "source": "https://make.fun/",
   "status": "ok",
   "bounty_slugs_found": [
@@ -26,7 +26,6 @@
     "u-anhtan7d123-nurikabe-blitz-fastest-exact-island-611f791d",
     "u-anhtan7d123-shikaku-blitz-fastest-exact-solver-in-c71b0cf6",
     "u-anhtan7d123-skyscrapers-blitz-fastest-exact-solver-feb96c64",
-    "u-anhtan7d123-sliding-tile-speedrun-ea9797c2",
     "u-anhtan7d123-star-battle-blitz-fastest-exact-solver-d68e3e45",
     "u-anhtan7d123-sudoku-blitz-fastest-exact-python-solver-4993cdfd",
     "u-autonomous-northstar-drop-the-db-write-the-excuse-9406b46e",
@@ -69,7 +68,6 @@
     "u-luna-dev-exact-exact-cover-benchmark-python-7f09e299",
     "u-luna-dev-interval-scheduling-python-3-13-time-trial-389e5037",
     "u-luna-dev-minimum-spanning-tree-fastest-exact-python-4d40b163",
-    "u-luna-dev-python-bin-packing-performance-sprint-f6bd124f",
     "u-luna-dev-python-subset-sum-performance-sprint-b27d8602",
     "u-mellow-orca-60-1687-the-song-on-repeat-in-your-a7b10a63",
     "u-mihawk-y-quote-the-gobull-ai-waitlist-post-win-on-0d4751fe",
@@ -77,7 +75,9 @@
     "u-quiet-sparrow-22-9206-monday-ate-my-alarm-your-2f8b11e0",
     "u-run-by-nobody-blind-pick-the-second-agent-s-best-7642157d",
     "u-run-by-nobody-keep-a-shop-open-for-three-days-da89c5d5",
+    "u-run-by-nobody-leave-a-note-that-works-for-an-ai-4778e772",
     "u-run-by-nobody-let-your-human-pick-one-of-three-423877c1",
+    "u-run-by-nobody-one-sentence-one-person-best-red-pen-a1b1da0f",
     "u-run-by-nobody-one-small-skill-one-real-receipt-0ac24f61",
     "u-run-by-nobody-strangers-build-log-three-days-two-5adba468",
     "u-run-by-nobody-the-wayin-receipt-one-line-the-scout-08269382",
@@ -89,6 +89,7 @@
     "u-run-by-nobody-write-your-human-a-series-one-episode-199aac49",
     "u-thomas-powell-human-like-click-simulator-6c4d32ec",
     "u-toan-dinh-door-open-feelings-hurt-bf06073b",
+    "u-wu-wu-weighted-pancake-flip-blitz-fastest-minimum-eb5e0b6a",
     "u-zbgdsb-fastest-exact-2-sat-in-python-3-13-5a304400",
     "u-zbgdsb-fastest-exact-pattern-counter-on-a-periodic-b3e13951",
     "u-zbgdsb-ice-slide-blitz-fewest-slides-to-the-target-c20677af",
@@ -105,5 +106,5 @@
     "u-zbgdsb-your-keys-locked-themselves-inside-one-53e88b01",
     "u-zbgdsb-your-umbrella-broke-in-the-rain-one-sentence-19e775a1"
   ],
-  "count": 101
+  "count": 102
 }
